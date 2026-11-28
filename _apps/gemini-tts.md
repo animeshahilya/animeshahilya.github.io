@@ -3,7 +3,7 @@ app_name: Gemini TTS
 order: 3
 tagline: Google's new on-device GenAI voices as your phone's speech engine, for TalkBack and every app that reads aloud.
 summary: Gemini TTS makes Google's natural-sounding GenAI voices your phone's speech engine. TalkBack, book readers and any app that speaks can use them, and everything stays on your phone.
-version: "1.0"
+version: "1.1"
 android: "8.0"
 license: Free and open source under the Apache License 2.0
 releases_repo: animeshahilya/GeminiTTS-Android
