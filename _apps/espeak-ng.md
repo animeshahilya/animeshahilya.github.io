@@ -3,7 +3,7 @@ app_name: eSpeak NG for Android
 order: 1
 tagline: A free, offline speech engine that speaks like NVDA, with better Hindi and Indian-language voices.
 summary: A free, offline speech engine for Android. It speaks the way NVDA does and adds better Hindi and Indian-language voices. It works with TalkBack and any app that reads text aloud.
-version: "2.19"
+version: "2.20"
 android: "8.0"
 license: Free and open source under GPL v3
 releases_repo: animeshahilya/espeak-ng
@@ -13,12 +13,13 @@ feature_groups:
   - title: Why use it
     features:
       - { title: Sounds like NVDA, text: "It uses the same voices and the same None, Some, Most and All symbol levels, so your phone sounds like your computer." }
-      - { title: Settings in Hindi, text: "The app and the NVDA add-on are in English and Hindi." }
+      - { title: In nine languages, text: "The app is in English, Hindi, Arabic, Brazilian Portuguese, French, German, Russian, Spanish and Turkish. The NVDA add-on is in English and Hindi." }
       - { title: Made for Indian languages, text: "Better Hindi, Bengali, Marathi and Urdu, plus fixes for Tamil, Telugu, Gujarati, Punjabi, Malayalam and more." }
-      - { title: Natural voices, text: "Optional human-sounding voices, including 58 for Indian languages like Hindi, Tamil and Bengali and dialects like Bhojpuri and Chhattisgarhi. They speak offline once downloaded and stay off until you turn them on. You can also import your own, including tiny-voca and Kitten voices, and MMS voices for hundreds of languages." }
+      - { title: Natural voices, text: "Optional human-sounding voices, including 58 for Indian languages like Hindi, Tamil and Bengali and dialects like Bhojpuri and Chhattisgarhi. They speak offline once downloaded and stay off until you turn them on. You can also import your own, including tiny-voca, Kitten and Pocket TTS voices, and MMS voices for hundreds of languages." }
+      - { title: Voices for books, text: "Six Kokoro voices, American and British, for long reading in English." }
       - { title: Mixed-language text, text: "Each sentence can be read in its own language, like Arabic and Kurdish, Russian and Ukrainian, or Hindi and Marathi, even without natural voices." }
       - { title: Reads Hinglish, text: "English voices can read Hindi typed in English letters, like “aap kaise ho”, with proper Hindi pronunciation. (Beta)" }
-      - { title: Fast and fully offline, text: "It needs no internet and sends no data anywhere. Speech starts instantly, even on older phones." }
+      - { title: Fast and fully offline, text: "Speech needs no internet, and what is read never leaves your phone. If the app crashes, it can send an anonymous report, which you can turn off. Speech starts instantly, even on older phones." }
       - { title: Also for NVDA on Windows, text: "The same engine is an NVDA add-on, with the same natural voices on 64-bit NVDA. It sits beside NVDA's own eSpeak NG. Download the file ending in .nvda-addon from the same release." }
       - { title: Over 100 languages, text: "You also get 248 character voices from the community collection." }
       - { title: Your own pronunciations, text: "Fix any word, set an exact pronunciation, or change how single characters are read, then share your rules." }
