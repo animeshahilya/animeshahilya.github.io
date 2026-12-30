@@ -3,7 +3,7 @@ app_name: eSpeak NG for Android
 order: 1
 tagline: A free, offline speech engine that speaks like NVDA, with better Hindi and Indian-language voices.
 summary: A free, offline speech engine for Android. It speaks the way NVDA does and adds better Hindi and Indian-language voices. It works with TalkBack and any app that reads text aloud.
-version: "2.21"
+version: "2.22"
 android: "8.0"
 license: Free and open source under GPL v3
 releases_repo: animeshahilya/espeak-ng
@@ -15,8 +15,8 @@ feature_groups:
       - { title: Sounds like NVDA, text: "It uses the same voices and the same None, Some, Most and All symbol levels, so your phone sounds like your computer." }
       - { title: In nine languages, text: "The app is in English, Hindi, Arabic, Brazilian Portuguese, French, German, Russian, Spanish and Turkish. The NVDA add-on is in English and Hindi." }
       - { title: Made for Indian languages, text: "Better Hindi, Bengali, Marathi and Urdu, plus fixes for Tamil, Telugu, Gujarati, Punjabi, Malayalam and more." }
-      - { title: Natural voices, text: "Optional human-sounding voices, including 58 for Indian languages like Hindi, Tamil and Bengali and dialects like Bhojpuri and Chhattisgarhi. They speak offline once downloaded and stay off until you turn them on. You can also import your own, including Tiny Voca, Kitten and Pocket TTS voices, and MMS voices for hundreds of languages." }
-      - { title: Voices for books, text: "Six Kokoro voices, American and British, for long reading in English." }
+      - { title: Natural voices, text: "Optional human-sounding voices, including 66 for Indian languages like Hindi, Tamil, Odia and Manipuri and dialects like Bhojpuri and Chhattisgarhi. They speak offline once downloaded and stay off until you turn them on. You can also import your own, including Tiny Voca, Kitten, Pocket TTS and Phonon voices, and MMS voices for hundreds of languages." }
+      - { title: Voices for books, text: "Six Kokoro and 42 Phonon voices, American and British, for long reading in English." }
       - { title: Voices with character, text: "Ten Kale studio voices for English: newsreaders, a radio host, a detective, a film trailer narrator and more." }
       - { title: Mixed-language text, text: "Each sentence can be read in its own language, like Arabic and Kurdish, Russian and Ukrainian, or Hindi and Marathi, even without natural voices." }
       - { title: Reads Hinglish, text: "English voices can read Hindi typed in English letters, like “aap kaise ho”, with proper Hindi pronunciation. (Beta)" }
